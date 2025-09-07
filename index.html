@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mizanur Rahman - Professional Web Designer & WordPress Expert</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e40af',
+                        secondary: '#3b82f6'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+
+        .skill-bar {
+            transition: width 2s ease-in-out;
+        }
+
+        .project-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -6px;
+            top: 24px;
+            width: 12px;
+            height: 12px;
+            background: #3b82f6;
+            border-radius: 50%;
+            border: 3px solid white;
+            box-shadow: 0 0 0 3px #e5e7eb;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm fixed w-full top-0 z-50">
+        <nav class="px-6 py-4">
+            <div class="max-w-7xl mx-auto flex items-center justify-between">
+                <div class="font-['Pacifico'] text-2xl text-primary">Mizanur Rahman</div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-primary transition-colors">About</a>
+                    <a href="#services" class="text-gray-700 hover:text-primary transition-colors">Services</a>
+                    <a href="#portfolio" class="text-gray-700 hover:text-primary transition-colors">Portfolio</a>
+                    <a href="#skills" class="text-gray-700 hover:text-primary transition-colors">Skills</a>
+                    <a href="#experience" class="text-gray-700 hover:text-primary transition-colors">Experience</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                </div>
+                <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-blue-700 transition-colors whitespace-nowrap">
+                    Hire Me
+                </button>
+                <button class="md:hidden w-8 h-8 flex items-center justify-center">
+                    <i class="ri-menu-line text-xl"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center relative overflow-hidden" style="background-image: url('https://readdy.ai/api/search-image?query=modern%20professional%20office%20workspace%20with%20soft%20lighting%2C%20clean%20minimalist%20background%2C%20subtle%20tech%20elements%2C%20gradient%20blue%20to%20white%20background%2C%20professional%20atmosphere%2C%20high%20quality%20photography%2C%20contemporary%20design&width=1920&height=1080&seq=hero001&orientation=landscape'); background-size: cover; background-position: center;">
+        <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent"></div>
+        <div class="max-w-7xl mx-auto px-6 py-20 relative z-10 w-full">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h1 class="text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
+                        Hi, I'm <span class="text-primary">Mizanur Rahman</span>
+                    </h1>
+                    <h2 class="text-2xl lg:text-3xl text-gray-700 font-medium">
+                        Professional Web Designer & Developer | WordPress Expert
+                    </h2>
+                    <p class="text-lg text-gray-600 leading-relaxed max-w-xl">
+                        Helping Businesses and Creators Build Stunning, Functional Websites. Passionate about Turning Ideas into Digital Reality with 3+ years of experience.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="https://shorturl.at/QulIy" 
+                           class="bg-primary text-white px-8 py-3 !rounded-button hover:bg-blue-700 transition-colors whitespace-nowrap flex items-center gap-2"
+                           download>
+                           <i class="ri-download-line"></i>
+                           Download CV
+                        </a>
+
+                        <button class="border-2 border-primary text-primary px-8 py-3 !rounded-button hover:bg-primary hover:text-white transition-colors whitespace-nowrap">
+                            Contact Me
+                        </button>
+                    </div>
+                    <div class="flex gap-4 pt-4">
+                        <a href="https://shorturl.at/e1P0S" class="w-12 h-12 flex items-center justify-center bg-gray-100 hover:bg-primary hover:text-white transition-colors rounded-full">
+                            <i class="ri-linkedin-fill text-xl"></i>
+                        </a>
+                        <a href="https://shorturl.at/ndli0" class="w-12 h-12 flex items-center justify-center bg-gray-100 hover:bg-primary hover:text-white transition-colors rounded-full">
+                            <i class="ri-github-fill text-xl"></i>
+                        </a>
+                        <a href="https://shorturl.at/VAAtK" class="w-12 h-12 flex items-center justify-center bg-gray-100 hover:bg-primary hover:text-white transition-colors rounded-full">
+                            <i class="ri-twitter-fill text-xl"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 flex items-center justify-center bg-gray-100 hover:bg-primary hover:text-white transition-colors rounded-full">
+                            <i class="ri-dribbble-fill text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:flex justify-end hidden">
+                    <div class="relative">
+                        <div class="w-80 h-80 rounded-full overflow-hidden border-8 border-white shadow-2xl">
+                            <img src="https://i.ibb.co.com/FbRSd3M7/Untitled-design-6.jpg">
+                        </div>
+                        <div class="absolute -top-4 -right-4 w-24 h-24 bg-primary/10 rounded-full"></div>
+                        <div class="absolute -bottom-4 -left-4 w-16 h-16 bg-secondary/10 rounded-full"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">About Me</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Passionate web developer with 3+ years of experience creating digital solutions that make a difference.
+                </p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-bold text-gray-900">Professional Journey</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        With over 3 years of experience in web development, I specialize in creating stunning, functional websites that help businesses grow. My expertise spans from front-end technologies like HTML, CSS, and JavaScript to backend solutions and WordPress development.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        I believe in the power of clean code, user-centered design, and continuous learning. Every project is an opportunity to create something meaningful and impactful.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center p-6 bg-gray-50 rounded-lg">
+                            <div class="text-3xl font-bold text-primary mb-2">300+</div>
+                            <div class="text-gray-600">Projects Completed</div>
+                        </div>
+                        <div class="text-center p-6 bg-gray-50 rounded-lg">
+                            <div class="text-3xl font-bold text-primary mb-2">3+</div>
+                            <div class="text-gray-600">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://readdy.ai/api/search-image?query=modern%20web%20development%20workspace%2C%20multiple%20monitors%20showing%20code%2C%20clean%20desk%20setup%2C%20professional%20developer%20environment%2C%20contemporary%20office%20design%2C%20high%20quality%20photography&width=600&height=400&seq=workspace001&orientation=landscape"
+                        alt="Workspace" class="w-full rounded-lg shadow-lg object-cover object-top">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">My Services</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Comprehensive web development solutions tailored to your business needs.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-lg mb-6">
+                        <i class="ri-code-s-slash-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Web Development</h3>
+                    <p class="text-gray-600 mb-6">
+                        Custom web applications built with modern technologies and best practices for optimal performance.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-center gap-2">
+                            <i class="ri-check-line text-green-500"></i> Responsive Design
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-check-line text-green-500"></i> Modern Frameworks
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-check-line text-green-500"></i> Performance Optimization
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-lg mb-6">
+                        <i class="ri-wordpress-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">WordPress Development</h3>
+                    <p class="text-gray-600 mb-6">
+                        Custom WordPress themes and plugins tailored to your specific business requirements.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-center gap-2">
+                            <i class="ri-check-line text-green-500"></i> Custom Themes
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-check-line text-green-500"></i> Plugin Development
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-check-line text-green-500"></i> E-commerce Solutions
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-lg mb-6">
+                        <i class="ri-palette-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">UI/UX Design</h3>
+                    <p class="text-gray-600 mb-6">
+                        User-centered design solutions that enhance user experience and drive conversions.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-center gap-2">
+                            <i class="ri-check-line text-green-500"></i> User Research
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-check-line text-green-500"></i> Wireframing
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="ri-check-line text-green-500"></i> Prototyping
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Skills & Expertise</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Technical skills and tools I use to bring your ideas to life.
+                </p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-lg font-semibold text-gray-900 flex items-center gap-3">
+                                <i class="ri-html5-fill text-orange-500 text-xl"></i>
+                                HTML/CSS
+                            </span>
+                            <span class="text-primary font-semibold">95%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-3">
+                            <div class="skill-bar bg-primary h-3 rounded-full" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-lg font-semibold text-gray-900 flex items-center gap-3">
+                                <i class="ri-javascript-fill text-yellow-500 text-xl"></i>
+                                JavaScript/jQuery
+                            </span>
+                            <span class="text-primary font-semibold">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-3">
+                            <div class="skill-bar bg-primary h-3 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-lg font-semibold text-gray-900 flex items-center gap-3">
+                                <i class="ri-bootstrap-fill text-purple-500 text-xl"></i>
+                                Bootstrap
+                            </span>
+                            <span class="text-primary font-semibold">90%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-3">
+                            <div class="skill-bar bg-primary h-3 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-lg font-semibold text-gray-900 flex items-center gap-3">
+                                <i class="ri-database-2-fill text-blue-500 text-xl"></i>
+                                MySQL
+                            </span>
+                            <span class="text-primary font-semibold">80%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-3">
+                            <div class="skill-bar bg-primary h-3 rounded-full" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-lg font-semibold text-gray-900 flex items-center gap-3">
+                                <i class="ri-wordpress-fill text-blue-600 text-xl"></i>
+                                WordPress
+                            </span>
+                            <span class="text-primary font-semibold">90%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-3">
+                            <div class="skill-bar bg-primary h-3 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="text-center p-6 bg-gray-50 rounded-lg hover:bg-primary/5 transition-colors">
+                        <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-lg mx-auto mb-4">
+                            <i class="ri-reactjs-line text-2xl text-primary"></i>
+                        </div>
+                        <h4 class="font-semibold text-gray-900 mb-2">React</h4>
+                        <p class="text-sm text-gray-600">Modern UI Development</p>
+                    </div>
+                    <div class="text-center p-6 bg-gray-50 rounded-lg hover:bg-primary/5 transition-colors">
+                        <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-lg mx-auto mb-4">
+                            <i class="ri-git-branch-line text-2xl text-primary"></i>
+                        </div>
+                        <h4 class="font-semibold text-gray-900 mb-2">Git</h4>
+                        <p class="text-sm text-gray-600">Version Control</p>
+                    </div>
+                    <div class="text-center p-6 bg-gray-50 rounded-lg hover:bg-primary/5 transition-colors">
+                        <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-lg mx-auto mb-4">
+                            <i class="ri-smartphone-line text-2xl text-primary"></i>
+                        </div>
+                        <h4 class="font-semibold text-gray-900 mb-2">Responsive</h4>
+                        <p class="text-sm text-gray-600">Mobile-First Design</p>
+                    </div>
+                    <div class="text-center p-6 bg-gray-50 rounded-lg hover:bg-primary/5 transition-colors">
+                        <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-lg mx-auto mb-4">
+                            <i class="ri-seo-line text-2xl text-primary"></i>
+                        </div>
+                        <h4 class="font-semibold text-gray-900 mb-2">SEO</h4>
+                        <p class="text-sm text-gray-600">Search Optimization</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Portfolio</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    A showcase of my recent work and projects that demonstrate my skills and creativity.
+                </p>
+            </div>
+            <div class="flex justify-center mb-12">
+                <div class="flex bg-white rounded-lg p-1 shadow-sm">
+                    <button class="filter-btn active px-6 py-2 !rounded-button text-sm font-medium transition-colors" data-filter="all">All Projects</button>
+                    <button class="filter-btn px-6 py-2 !rounded-button text-sm font-medium transition-colors" data-filter="web">Web Design</button>
+                    <button class="filter-btn px-6 py-2 !rounded-button text-sm font-medium transition-colors" data-filter="wordpress">WordPress</button>
+                    <button class="filter-btn px-6 py-2 !rounded-button text-sm font-medium transition-colors" data-filter="development">Development</button>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-sm" data-category="web wordpress">
+                    <div class="relative overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=modern%20e-commerce%20website%20design%2C%20clean%20product%20showcase%2C%20professional%20online%20store%20interface%2C%20contemporary%20web%20design%2C%20high%20quality%20screenshot%2C%20minimalist%20layout&width=400&height=300&seq=project001&orientation=landscape"
+                            alt="E-commerce Website" class="w-full h-48 object-cover object-top">
+                        <div class="absolute inset-0 bg-primary/80 opacity-0 hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <div class="flex gap-4">
+                                <button class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-gray-100">
+                                    <i class="ri-eye-line"></i>
+                                </button>
+                                <button class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-gray-100">
+                                    <i class="ri-external-link-line"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">E-commerce Platform</h3>
+                        <p class="text-gray-600 mb-4">Modern online store with advanced filtering and payment integration.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">WordPress</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">WooCommerce</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-sm" data-category="web development">
+                    <div class="relative overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=corporate%20business%20website%20design%2C%20professional%20company%20homepage%2C%20modern%20business%20web%20interface%2C%20clean%20corporate%20layout%2C%20high%20quality%20web%20design%20screenshot&width=400&height=300&seq=project002&orientation=landscape"
+                            alt="Corporate Website" class="w-full h-48 object-cover object-top">
+                        <div class="absolute inset-0 bg-primary/80 opacity-0 hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <div class="flex gap-4">
+                                <button class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-gray-100">
+                                    <i class="ri-eye-line"></i>
+                                </button>
+                                <button class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-gray-100">
+                                    <i class="ri-external-link-line"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Corporate Website</h3>
+                        <p class="text-gray-600 mb-4">Professional business website with custom CMS and analytics.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">HTML/CSS</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">JavaScript</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">Bootstrap</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-sm" data-category="wordpress development">
+                    <div class="relative overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=restaurant%20website%20design%2C%20food%20menu%20showcase%2C%20dining%20establishment%20web%20interface%2C%20modern%20restaurant%20homepage%2C%20culinary%20website%20design%2C%20high%20quality%20screenshot&width=400&height=300&seq=project003&orientation=landscape"
+                            alt="Restaurant Website" class="w-full h-48 object-cover object-top">
+                        <div class="absolute inset-0 bg-primary/80 opacity-0 hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <div class="flex gap-4">
+                                <button class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-gray-100">
+                                    <i class="ri-eye-line"></i>
+                                </button>
+                                <button class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-gray-100">
+                                    <i class="ri-external-link-line"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Restaurant Website</h3>
+                        <p class="text-gray-600 mb-4">Interactive menu system with online reservation functionality.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">WordPress</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">Custom Theme</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">jQuery</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-sm" data-category="web development">
+                    <div class="relative overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=portfolio%20website%20design%2C%20creative%20professional%20showcase%2C%20modern%20portfolio%20layout%2C%20designer%20portfolio%20interface%2C%20artistic%20web%20design%2C%20high%20quality%20screenshot&width=400&height=300&seq=project004&orientation=landscape"
+                            alt="Portfolio Website" class="w-full h-48 object-cover object-top">
+                        <div class="absolute inset-0 bg-primary/80 opacity-0 hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <div class="flex gap-4">
+                                <button class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-gray-100">
+                                    <i class="ri-eye-line"></i>
+                                </button>
+                                <button class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-gray-100">
+                                    <i class="ri-external-link-line"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Creative Portfolio</h3>
+                        <p class="text-gray-600 mb-4">Stunning portfolio showcase with smooth animations and interactions.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">React</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">CSS3</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">Animation</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-sm" data-category="wordpress web">
+                    <div class="relative overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=blog%20website%20design%2C%20content%20management%20system%2C%20modern%20blogging%20platform%2C%20editorial%20web%20interface%2C%20publishing%20website%20design%2C%20high%20quality%20screenshot&width=400&height=300&seq=project005&orientation=landscape"
+                            alt="Blog Platform" class="w-full h-48 object-cover object-top">
+                        <div class="absolute inset-0 bg-primary/80 opacity-0 hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <div class="flex gap-4">
+                                <button class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-gray-100">
+                                    <i class="ri-eye-line"></i>
+                                </button>
+                                <button class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-gray-100">
+                                    <i class="ri-external-link-line"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Blog Platform</h3>
+                        <p class="text-gray-600 mb-4">Content management system with advanced publishing features.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">WordPress</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">Custom CMS</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">SEO</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-sm" data-category="development web">
+                    <div class="relative overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=web%20application%20dashboard%2C%20admin%20panel%20interface%2C%20data%20visualization%20dashboard%2C%20modern%20web%20app%20design%2C%20professional%20dashboard%20layout%2C%20high%20quality%20screenshot&width=400&height=300&seq=project006&orientation=landscape"
+                            alt="Web Application" class="w-full h-48 object-cover object-top">
+                        <div class="absolute inset-0 bg-primary/80 opacity-0 hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <div class="flex gap-4">
+                                <button class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-gray-100">
+                                    <i class="ri-eye-line"></i>
+                                </button>
+                                <button class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-gray-100">
+                                    <i class="ri-external-link-line"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Web Application</h3>
+                        <p class="text-gray-600 mb-4">Complex dashboard with real-time data visualization and analytics.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">JavaScript</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">MySQL</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">API</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Professional Experience</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    My journey in web development and the milestones I've achieved along the way.
+                </p>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="relative">
+                    <div class="absolute left-8 top-0 bottom-0 w-0.5 bg-gray-200"></div>
+                    <div class="space-y-12">
+                        <div class="timeline-item relative pl-20">
+                            <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                                <div class="flex flex-wrap justify-between items-start mb-4">
+                                    <div>
+                                        <h3 class="text-xl font-bold text-gray-900">Senior Web Developer</h3>
+                                        <p class="text-primary font-medium">Freedom IT Institutions.</p>
+                                    </div>
+                                    <span class="text-sm text-gray-500 bg-gray-100 px-3 py-1 rounded-full">2023 - Present</span>
+                                </div>
+                                <p class="text-gray-600 mb-4">
+                                    Leading development of complex web applications and mentoring junior developers. Responsible for architecture decisions and code quality standards.
+                                </p>
+                                <ul class="list-disc list-inside text-sm text-gray-600 space-y-1">
+                                    <li>Developed 15+ enterprise-level web applications</li>
+                                    <li>Improved application performance by 40% through optimization</li>
+                                    <li>Led a team of 5 developers on major projects</li>
+                                    <li>Implemented modern development workflows and CI/CD pipelines</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item relative pl-20">
+                            <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                                <div class="flex flex-wrap justify-between items-start mb-4">
+                                    <div>
+                                        <h3 class="text-xl font-bold text-gray-900">WordPress Developer</h3>
+                                        <p class="text-primary font-medium">Freedom IT Institutions</p>
+                                    </div>
+                                    <span class="text-sm text-gray-500 bg-gray-100 px-3 py-1 rounded-full">2022 - 2023</span>
+                                </div>
+                                <p class="text-gray-600 mb-4">
+                                    Specialized in custom WordPress development, creating themes and plugins for diverse client requirements.
+                                </p>
+                                <ul class="list-disc list-inside text-sm text-gray-600 space-y-1">
+                                    <li>Built 25+ custom WordPress websites</li>
+                                    <li>Developed 8 custom plugins for specific client needs</li>
+                                    <li>Achieved 98% client satisfaction rate</li>
+                                    <li>Reduced website loading times by 50% on average</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item relative pl-20">
+                            <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                                <div class="flex flex-wrap justify-between items-start mb-4">
+                                    <div>
+                                        <h3 class="text-xl font-bold text-gray-900">Junior Web Developer</h3>
+                                        <p class="text-primary font-medium">Freedom IT Institutions</p>
+                                    </div>
+                                    <span class="text-sm text-gray-500 bg-gray-100 px-3 py-1 rounded-full">2021 - 2022</span>
+                                </div>
+                                <p class="text-gray-600 mb-4">
+                                    Started my professional journey focusing on front-end development and learning modern web technologies.
+                                </p>
+                                <ul class="list-disc list-inside text-sm text-gray-600 space-y-1">
+                                    <li>Contributed to 10+ client projects</li>
+                                    <li>Mastered responsive design principles</li>
+                                    <li>Learned modern JavaScript frameworks</li>
+                                    <li>Collaborated with design and backend teams</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Get In Touch</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Ready to start your next project? Let's discuss how I can help bring your ideas to life.
+                </p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <h3 class="text-2xl font-bold text-gray-900">Let's Work Together</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        I'm always excited to work on new projects and help businesses achieve their digital goals. Whether you need a complete website overhaul or just some technical consultation, I'm here to help.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg">
+                                <i class="ri-mail-line text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Email</h4>
+                                <p class="text-gray-600">mizanurr003@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg">
+                                <i class="ri-phone-line text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Phone</h4>
+                                <p class="text-gray-600">+8801987020063</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg">
+                                <i class="ri-map-pin-line text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Location</h4>
+                                <p class="text-gray-600">Ershadnagar,Tongi,Gazipur,Bangladesh</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg">
+                                <i class="ri-time-line text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Response Time</h4>
+                                <p class="text-gray-600">Within 24 hours</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 pt-4">
+                        <a href="#" class="w-12 h-12 flex items-center justify-center bg-primary text-white rounded-full hover:bg-blue-700 transition-colors">
+                            <i class="ri-linkedin-fill text-xl"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 flex items-center justify-center bg-primary text-white rounded-full hover:bg-blue-700 transition-colors">
+                            <i class="ri-github-fill text-xl"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 flex items-center justify-center bg-primary text-white rounded-full hover:bg-blue-700 transition-colors">
+                            <i class="ri-twitter-fill text-xl"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 flex items-center justify-center bg-primary text-white rounded-full hover:bg-blue-700 transition-colors">
+                            <i class="ri-dribbble-fill text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-sm">
+                    <form class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="John">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Doe">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="john@example.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Subject</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Project Discussion">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea rows="6" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm resize-none" placeholder="Tell me about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary text-white py-3 px-6 !rounded-button hover:bg-blue-700 transition-colors font-medium whitespace-nowrap">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <div class="font-['Pacifico'] text-2xl text-white mb-4">Mizanur Rahman</div>
+                    <p class="text-gray-400 mb-6 max-w-md">
+                        Professional Web Designer & Developer passionate about creating digital solutions that make a difference. Let's build something amazing together.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 hover:bg-primary rounded-full transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 hover:bg-primary rounded-full transition-colors">
+                            <i class="ri-github-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 hover:bg-primary rounded-full transition-colors">
+                            <i class="ri-twitter-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 hover:bg-primary rounded-full transition-colors">
+                            <i class="ri-dribbble-fill"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition-colors">About</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Services</a></li>
+                        <li><a href="#portfolio" class="text-gray-400 hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Web Development</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">WordPress</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">UI/UX Design</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">E-commerce</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Consulting</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm">
+                    © 2025 Mizanur Rahman.By Developer.
+                </p>
+                <button class="w-12 h-12 flex items-center justify-center bg-primary rounded-full hover:bg-blue-700 transition-colors mt-4 md:mt-0" onclick="scrollToTop()">
+                    <i class="ri-arrow-up-line text-white"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script id="navigation-scroll">
+        document.addEventListener('DOMContentLoaded', function() {
+            const header = document.querySelector('header');
+            const navLinks = document.querySelectorAll('nav a[href^="#"]');
+
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 100) {
+                    header.classList.add('bg-white/95', 'backdrop-blur-sm');
+                } else {
+                    header.classList.remove('bg-white/95', 'backdrop-blur-sm');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetSection = document.querySelector(targetId);
+                    if (targetSection) {
+                        const offsetTop = targetSection.offsetTop - 80;
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+    </script>
+
+    <script id="portfolio-filter">
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const projectCards = document.querySelectorAll('.project-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const filter = this.getAttribute('data-filter');
+
+                    filterBtns.forEach(b => {
+                        b.classList.remove('active', 'bg-primary', 'text-white');
+                        b.classList.add('text-gray-600');
+                    });
+
+                    this.classList.add('active', 'bg-primary', 'text-white');
+                    this.classList.remove('text-gray-600');
+
+                    projectCards.forEach(card => {
+                        if (filter === 'all' || card.getAttribute('data-category').includes(filter)) {
+                            card.style.display = 'block';
+                            setTimeout(() => {
+                                card.style.opacity = '1';
+                                card.style.transform = 'translateY(0)';
+                            }, 100);
+                        } else {
+                            card.style.opacity = '0';
+                            card.style.transform = 'translateY(20px)';
+                            setTimeout(() => {
+                                card.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+
+            filterBtns[0].classList.add('active', 'bg-primary', 'text-white');
+        });
+    </script>
+
+    <script id="skill-animation">
+        document.addEventListener('DOMContentLoaded', function() {
+            const skillBars = document.querySelectorAll('.skill-bar');
+            const skillsSection = document.querySelector('#skills');
+
+            const animateSkills = () => {
+                const sectionTop = skillsSection.offsetTop;
+                const sectionHeight = skillsSection.offsetHeight;
+                const windowHeight = window.innerHeight;
+                const scrollTop = window.pageYOffset;
+
+                if (scrollTop > sectionTop - windowHeight + 200) {
+                    skillBars.forEach(bar => {
+                        const width = bar.style.width;
+                        bar.style.width = '0%';
+                        setTimeout(() => {
+                            bar.style.width = width;
+                        }, 200);
+                    });
+                    window.removeEventListener('scroll', animateSkills);
+                }
+            };
+
+            window.addEventListener('scroll', animateSkills);
+        });
+    </script>
+    
+</body>
+
+</html>
